@@ -729,5 +729,22 @@
                 "version": "5.0.0.93"
             }
         ]
+    },
+    {
+        "date": "12/29/2026 05:56:05",
+        "failed": 29,
+        "passed": 1745,
+        "skipped": 259,
+        "total_ops": 205,
+        "versions": [
+            {
+                "name": "onnx",
+                "version": "1.23.2"
+            },
+            {
+                "name": "opencv-python-headless",
+                "version": "5.1.0.95"
+            }
+        ]
     }
 ]
