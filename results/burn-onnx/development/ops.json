@@ -1187,8 +1187,8 @@
         "domain": "",
         "failed_tests": 0,
         "op_type": "Resize",
-        "passed_tests": 10,
-        "skipped_tests": 29,
+        "passed_tests": 25,
+        "skipped_tests": 14,
         "total_tests": 39
     },
     {
